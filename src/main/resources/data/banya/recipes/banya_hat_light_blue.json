@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "WWW",
+    "W W"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:light_blue_wool"
+    }
+  },
+  "result": {
+    "id": "banya:banya_hat",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 3847130
+      }
+    }
+  }
+}

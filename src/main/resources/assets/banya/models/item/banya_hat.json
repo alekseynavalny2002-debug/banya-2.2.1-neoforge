@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "banya:item/banya_hat",
+    "layer1": "banya:item/banya_hat_overlay"
+  }
+}

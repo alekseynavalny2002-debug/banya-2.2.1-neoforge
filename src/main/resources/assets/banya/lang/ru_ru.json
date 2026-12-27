@@ -1,0 +1,13 @@
+{
+  "itemGroup.banya": "Баня",
+  "item.banya.banya": "Баня",
+  "item.banya.venik": "Веник",
+  "item.banya.banya_hat": "Банная шапка",
+  "block.banya.banya_stove": "Банная печь",
+  "hud.banya.temperature": "Температура в бане: %s °C",
+  "hud.banya.danger": "Перегрев! Выходи!",
+  "message.banya.no_room": "Нужна ровная свободная площадка 9×8 и 10 блоков в высоту",
+  "death.attack.banya_overheat": "%1$s перегрелся в бане",
+  "death.attack.banya_overheat.player": "%1$s перегрелся в бане, спасаясь от %2$s",
+  "subtitles.banya.koch": "Коч!"
+}

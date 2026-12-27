@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="banya"
+version="2.2.1"
+displayName="Баня"
+authors="Banya Mod Team"
+description='''Баня, печь, веник и цветные банные шапки. NeoForge 1.21.1.'''
+
+[[dependencies.banya]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.banya]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
